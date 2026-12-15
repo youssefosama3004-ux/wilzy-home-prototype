@@ -1,5 +1,7 @@
-# Wilzy · Home prototype
+# Wilzy · Home and Learn prototype
 
-Live, clickable prototype of the Wilzy Home screen: before KYC, KYC done with no top up, and funded, each in Light and Teal. Built from `ui-kit/` in the Wilzy design team repo. Sample data only.
+Live, clickable prototypes built from `ui-kit/` in the Wilzy design team repo. Sample data only.
 
-Direct links: add `#light-1`, `#light-2`, `#light-3`, `#teal-1`, `#teal-2` or `#teal-3` to the address.
+**Home** (`index.html`): before KYC, KYC done with no top up, and funded, each in Light and Teal. Direct links: add `#light-1`, `#light-2`, `#light-3`, `#teal-1`, `#teal-2` or `#teal-3` to the address. "View All" in Bytes opens the Learn prototype.
+
+**Learn and Bytes** (`learn.html`, draft): Learn landing, Meet Bytes, the Bytes grid, the Categories sheet and a category page, each in Light and Dark. Direct links: `learn.html#learn-landing-light`, `#learn-landing-dark`, `#bytes-3-grid-light`, `#bytes-categories-sheet-dark`, `#bytes-category-light` and more (the side panel lists every state).

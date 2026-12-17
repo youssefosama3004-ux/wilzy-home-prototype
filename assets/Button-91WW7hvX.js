@@ -1,0 +1,1 @@
+import{j as e}from"./PrototypeApp-D1eKxZq9.js";function s({size:t="large",className:o,type:n="button",...a}){return e.jsx("button",{type:n,className:["wz-button",o].filter(Boolean).join(" "),"data-size":t,...a})}export{s as B};

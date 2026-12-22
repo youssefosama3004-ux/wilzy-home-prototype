@@ -85,3 +85,11 @@
   gap: var(--space-24);
   padding-top: calc(var(--wz-status-h, var(--size-status-bar)) + var(--size-header) + var(--space-24));
 }
+
+/* Widgets 16 apart (Figma changed 24 to 16 on 22 Dec). First widget stays 24 below C1's top. */
+.wz-home-page__sheet,
+.wz-home-page__bottom-group,
+.wz-home-page:not([data-state=funded]) .wz-home-page__content,
+.wz-plan-empty__content { gap: var(--space-16); }
+[data-theme=light] .wz-learn-landing__content,
+[data-theme=light].wz-learn-landing .wz-learn-landing__content { gap: var(--space-16); }

@@ -50,8 +50,21 @@
 .wz-product-card__art-area { border-radius: var(--radius-12); }
 .wz-product-card__body { padding: var(--space-12) 0 0; border: 0; background: transparent; }
 
-/* First widget sits 24 below C1's top (light states; Funded already has it on the sheet) */
-.wz-home-page:not([data-state=funded]) .wz-home-page__content { padding-top: calc(var(--wz-topbar-h) + var(--space-24)); }
+/* Light states (before top-up): teal top bar like Figma, with C1 as a rounded #FAFAFA sheet under it.
+   First widget sits 24 below C1's top. Funded already works this way. */
+.wz-home-page:not([data-state=funded]) .wz-topbar[data-variant=light] {
+  --home-top-bar-bg: var(--home-band-bg);
+  --home-status-bar-fg: var(--color-neutral-0);
+  --home-header-button-bg: var(--home-glass);
+  --home-header-icon: var(--color-neutral-25);
+}
+.wz-home-page:not([data-state=funded]) .wz-home-page__scroll { background: linear-gradient(var(--home-band-bg) 50%, #fafafa 50%); }
+.wz-home-page:not([data-state=funded]) .wz-home-page__content {
+  margin-top: var(--wz-topbar-h);
+  padding-top: var(--space-24);
+  border-radius: var(--radius-16) var(--radius-16) 0 0;
+  background: #fafafa;
+}
 
 /* Plan (Wilzy Tanks home): same C1, card widgets, first widget 24 below the top. Inner bordered card is kept. */
 .wz-plan-empty { --home-page-bg: #fafafa; background: #fafafa; }

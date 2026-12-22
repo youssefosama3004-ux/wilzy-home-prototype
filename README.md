@@ -2,6 +2,8 @@
 
 Live, clickable prototypes built from `ui-kit/` in the Wilzy design team repo. Sample data only.
 
+**22 Dec 2026 update** (matches Figma page "Latest Changes 22-12-2026", Direction A): the screen background is #FAFAFA; Home widgets are white cards (radius 12, shadow 0 0 16 0 #000 5%, header inside, 16 padding) 24 apart, with the first one 24 below the top; items inside cards are flat (investment rows and saving goals have no fill, with hairline dividers; product tiles keep only their art area); the Wilzy Tanks promo and the ad are 361×272. The same background, card and spacing rules apply on Plan (inner bordered card kept) and Learn landing (light only). All of it is in `assets/dec22.css`, loaded after the built CSS: delete that file and its `<link>` lines to go back.
+
 **Home** (`index.html`, 17 Dec 2026): the 3 approved states. Before KYC (light), KYC done with no top up (light), and Funded (teal: Home turns teal at the first top-up). Direct links: add `#home-before-kyc`, `#home-kyc-done-no-top-up` or `#home-funded` to the address; the old `#light-1..3` and `#teal-1..3` links still open the nearest state. "Complete onboarding" opens the second state and "Top up" opens Funded. "View All" in Bytes opens the Learn prototype with the Meet Bytes sheet; tapping a short video opens its Byte page.
 
 **Plan** (`plan.html`, 17 Dec 2026): the Saving tanks journey from the Plan empty state (Figma 1455:43273): Start a Tank, choose goal or Free Tank, amount, name, date or monthly amount (keypad sheets, error when monthly is above the target), preview, tank ready, payment. The Plan tab on Home and Learn opens it; `?flow` keeps it panel-free.

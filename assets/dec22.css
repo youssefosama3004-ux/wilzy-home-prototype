@@ -1,0 +1,74 @@
+/* 22 Dec 2026 · Matches Figma page "Latest Changes 22-12-2026" (Direction A).
+   Loaded after the built CSS, so it overrides it. Remove this file and its <link> to go back. */
+
+/* C1 background: #FAFAFA instead of white */
+.wz-home-page { --home-page-bg: #fafafa; }  /* also tints the tab-bar fade */
+.wz-home-page,
+.wz-home-page__sheet,
+.wz-home-page[data-state=funded] .wz-home-page__content { background: #fafafa; }
+.wz-home-page[data-state=funded] .wz-home-page__scroll {
+  background: linear-gradient(var(--home-band-bg) 50%, #fafafa 50%);
+}
+
+/* Widgets are cards: white, radius 12, shadow 0 0 16 0 #000 5%, 16 padding, header inside */
+.wz-my-investments,
+.wz-my-saving-goals,
+.wz-bytes-section,
+.wz-grow-your-money,
+.wz-home-skeleton__section {
+  align-self: stretch;
+  width: auto;
+  margin-inline: var(--space-16);
+  padding-block: var(--space-16);
+  overflow: hidden;
+  border-radius: var(--radius-12);
+  background: var(--color-neutral-0);
+  box-shadow: 0 0 16px rgba(0, 0, 0, .05);
+}
+.wz-start-card { background: var(--color-neutral-0); box-shadow: 0 0 16px rgba(0, 0, 0, .05); }
+
+/* Accent and image cards keep their fill and get the shadow only */
+.wz-saving-tanks-promo,
+.wz-ads__track { box-shadow: 0 0 16px rgba(0, 0, 0, .05); }
+
+/* Wilzy Tanks promo and ad: 361 x 272 */
+.wz-saving-tanks-promo { height: 272px; }
+.wz-saving-tanks-promo__brand-arch { top: 107.28px; }
+.wz-ads__slide { height: 272px; }
+.wz-ads__img { width: 131.36% !important; height: 377.72% !important; left: -6.83% !important; top: -214.04% !important; }
+
+/* Flat items inside cards: no tinted boxes, hairline dividers */
+.wz-my-investments__investments-carousel { gap: var(--space-24); }
+.wz-my-investments__investment-column { gap: 0; }
+.wz-stock { padding: var(--space-12) 0; border-radius: 0; background: transparent; }
+.wz-my-investments__investment-column > .wz-stock:not(:last-child) { border-bottom: 1px solid var(--color-neutral-100); }
+
+.wz-my-saving-goals__saving-goals-row { gap: var(--space-16); }
+.wz-saving-goal-card { padding: var(--space-8) 0; border-radius: 0; background: transparent; }
+.wz-saving-goal-card:not(:last-child) { padding-inline-end: var(--space-16); border-inline-end: 1px solid var(--color-neutral-100); }
+
+.wz-product-card__art-area { border-radius: var(--radius-12); }
+.wz-product-card__body { padding: var(--space-12) 0 0; border: 0; background: transparent; }
+
+/* First widget sits 24 below C1's top (light states; Funded already has it on the sheet) */
+.wz-home-page:not([data-state=funded]) .wz-home-page__content { padding-top: calc(var(--wz-topbar-h) + var(--space-24)); }
+
+/* Plan (Wilzy Tanks home): same C1, card widgets, first widget 24 below the top. Inner bordered card is kept. */
+.wz-plan-empty { --home-page-bg: #fafafa; background: #fafafa; }
+.wz-plan-empty__content { padding-top: calc(var(--wz-status-h, var(--size-status-bar)) + var(--size-header) + var(--space-24)); }
+.wz-plan-empty__section,
+.wz-plan-empty__section--tanks {
+  padding: var(--space-16);
+  border-radius: var(--radius-12);
+  background: var(--color-neutral-0);
+  box-shadow: 0 0 16px rgba(0, 0, 0, .05);
+}
+
+/* Learn landing, light only: C1 #FAFAFA, cards 24 apart, first card 24 below the top */
+[data-theme=light].wz-learn-landing,
+[data-theme=light] .wz-learn-landing { --learn-page-bg: #fafafa; --home-page-bg: #fafafa; background: #fafafa; }
+[data-theme=light] .wz-learn-landing__content,
+[data-theme=light].wz-learn-landing .wz-learn-landing__content {
+  gap: var(--space-24);
+  padding-top: calc(var(--wz-status-h, var(--size-status-bar)) + var(--size-header) + var(--space-24));
+}

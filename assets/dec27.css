@@ -1,0 +1,75 @@
+/* 27 Dec 2026 · Learn, light: matches the frames in Figma "Latest Changes 22-12-2026" (section 1503:22275).
+   Loaded last. Remove this file and its <link> in learn.html and index.html to go back. Dark is parked, so it is not changed. */
+
+/* The assistant is a 40 circle, green ring included in the picture, with a 44 touch area. Same on Home, Plan and Learn. */
+.wz-topbar__avatar { position: relative; width: 40px; height: 40px; padding: 0; background: none; }
+.wz-topbar__avatar::before { content: ''; position: absolute; inset: -2px; }
+.wz-topbar__avatar img { width: 40px; height: 40px; content: url(./assistant.webp); }
+
+[data-theme=light] {
+  --learn-teal: #003239;
+  --learn-on-teal: #f6fafb;
+  --learn-label: #295c62;
+}
+
+/* Learn landing: teal top bar, the page is a rounded sheet under it */
+[data-theme=light] .wz-learn-landing {
+  --home-top-bar-bg: var(--learn-teal);
+  --home-status-bar-fg: #fff;
+  --home-header-button-bg: rgb(255 255 255 / .1);
+  --home-header-icon: #e1eff1;
+  --wz-learn-top: calc(var(--wz-status-h, var(--size-status-bar)) + var(--size-header));
+}
+[data-theme=light] .wz-learn-landing .wz-learn-landing__scroll { background: linear-gradient(var(--learn-teal) 50%, #fafafa 50%); }
+[data-theme=light] .wz-learn-landing .wz-learn-landing__content {
+  box-sizing: border-box;
+  min-height: calc(100% - var(--wz-learn-top));
+  margin-top: var(--wz-learn-top);
+  padding-top: var(--space-24);
+  border-radius: var(--radius-16) var(--radius-16) 0 0;
+  background: #fafafa;
+}
+
+/* The arrow at the bottom right of each card: 40 circle, white 40%, blur 8, 24 icon */
+[data-theme=light] .wz-learn-card::after {
+  content: '';
+  position: absolute;
+  right: 20px;
+  bottom: 24px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgb(255 255 255 / .4) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14.43 5.93 20.5 12l-6.07 6.07M3.5 12h16.83'/%3E%3C/svg%3E") center / 24px no-repeat;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+/* Loading */
+[data-theme=light] :is(.wz-learn-landing, .wz-bytes-screen) { --skeleton-block: #e1eff1; --skeleton-line: #c7dee1; }
+
+/* Bytes and category pages: teal top bar, chips 16 under it */
+[data-theme=light] .wz-bytes-screen {
+  --bytes-top-bar-bg: var(--learn-teal);
+  --bytes-title: var(--learn-on-teal);
+  --bytes-icon: var(--learn-on-teal);
+  --bytes-back-bg: rgb(255 255 255 / .05);
+  --bytes-tab-bg: #f6fafb;
+  --bytes-tab-label: var(--learn-label);
+}
+[data-theme=light] .wz-bytes-bar .wz-statusbar { color: #fff; }
+[data-theme=light] .wz-bytes-screen__tabs { margin-top: 14px; }
+[data-theme=light] .wz-bytes-screen__scroll { top: calc(var(--wz-bytes-bar-h) + 16px + 40px + var(--space-16)); }
+[data-theme=light] .wz-category .wz-category__scroll { top: calc(var(--wz-bytes-bar-h) + 16px + 40px + 14px); }
+/* Filter and Saved are 40 circles like Back */
+[data-theme=light] .wz-bytes-bar__icon { top: 8px; width: 40px; height: 40px; border-radius: 50%; background: var(--bytes-back-bg); }
+[data-theme=light] .wz-bytes-bar__icon::before { content: ''; position: absolute; inset: -2px; }
+[data-theme=light] .wz-bytes-bar__icon--saved { right: 16px; }
+[data-theme=light] .wz-bytes-bar__icon--filter { right: 64px; }
+
+/* Categories sheet */
+[data-theme=light] .wz-cats { --sheet-title: #13464c; --sheet-tile-name: #13464c; --sheet-tile-count: #3f7b81; --sheet-close-bg: #f6fafb; }
+[data-theme=light] .wz-cat-tile[data-selected] .wz-cat-tile__name { color: var(--color-accent-primary-500); }
+
+/* Meet Bytes sheet */
+[data-theme=light] .wz-meet { --meet-title: #13464c; }
+[data-theme=light] .wz-meet__body { width: 291px; }

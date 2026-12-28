@@ -60,10 +60,12 @@
 [data-theme=light] .wz-bytes-screen__tabs { margin-top: 14px; }
 [data-theme=light] .wz-bytes-screen__scroll { top: calc(var(--wz-bytes-bar-h) + 16px + 40px + var(--space-16)); }
 [data-theme=light] .wz-category .wz-category__scroll { top: calc(var(--wz-bytes-bar-h) + 16px + 40px + 14px); }
-/* Filter and Saved are 40 circles like Back */
+/* Saved is a 40 circle like Back */
 [data-theme=light] .wz-bytes-bar__icon { top: 8px; width: 40px; height: 40px; border-radius: 50%; background: var(--bytes-back-bg); }
 [data-theme=light] .wz-bytes-bar__icon::before { content: ''; position: absolute; inset: -2px; }
 [data-theme=light] .wz-bytes-bar__icon--saved { right: 16px; }
+/* 28 Dec 2026 · Filter is postponed, so its icon is hidden, in light and dark. Delete this rule to bring it back. */
+.wz-bytes-bar__icon--filter { display: none; }
 [data-theme=light] .wz-bytes-bar__icon--filter { right: 64px; }
 
 /* Categories sheet */

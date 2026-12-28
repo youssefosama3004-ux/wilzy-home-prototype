@@ -44,6 +44,9 @@
   backdrop-filter: blur(8px);
 }
 
+/* 28 Dec 2026 · Shade on the Bytes card: 50%, was 70% (Figma 1503:22298) */
+[data-theme=light] .wz-learn-card[data-fade=teal] .wz-learn-card__fade { background: var(--learn-bytes-fade-teal); opacity: .5; }
+
 /* Loading */
 [data-theme=light] :is(.wz-learn-landing, .wz-bytes-screen) { --skeleton-block: #e1eff1; --skeleton-line: #c7dee1; }
 
